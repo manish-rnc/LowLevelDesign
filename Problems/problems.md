@@ -3,7 +3,7 @@ First learn Interview approach and coding structure also
 
 1. Tic-Tac-Toe   ( Basic OOP modelling, game loop )
 2. Parking Lot   ( Management Systems, Strategy, Factory, Singleton )
-3. Vending Machine / ATM Machine   ( State (ATM adds Chain of Responsibility) )
+3. Vending Machine / ATM Machine   ( State, ATM adds Chain of Responsibility )
 4. Logging Framework   ( Singleton, Chain of Responsibility )
 
 5. LRU Cache   ( Data structure design )
