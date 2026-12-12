@@ -7,7 +7,8 @@
    ii) Behavioral (7 types) : Ex- sequence diagram
 4) Design Principles : SOLID, DRY, KISS, YAGNI 
 5) Design Patterns
-6) Concurrency, Schema and API design  
+6) Concurrency, Schema and API design
+7) Problems (solving method, case studies) 
 
 -----------------------------------------------------------------------------------------------------------
 
