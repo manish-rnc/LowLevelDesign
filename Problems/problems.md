@@ -1,4 +1,4 @@
-First learn Interview approach, method for any problem and coding structure also 
+First learn Interview approach, method for any LLD problem and coding structure also 
 -------------------
 
 1. Tic-Tac-Toe   ( Basic OOP modelling, game loop )
