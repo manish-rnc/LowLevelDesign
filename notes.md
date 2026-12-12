@@ -12,12 +12,6 @@
 
 -----------------------------------------------------------------------------------------------------------
 
-2 formats : 
-- Discussion LLD (45–60 min): you get a whiteboard or doc, a class diagram, the core code, and follow-up questions.
-- Machine coding (90–120 min): you write working, runnable code with a demo main. Common at Indian product companies like Flipkart, Swiggy and Razorpay. It needs more coding speed and a clean folder structure.
-
------------------------------------------------------------------------------------------------------------
-
 https://www.geeksforgeeks.org/modern-c-design-patterns-tutorial/
 
 https://refactoring.guru/design-patterns
