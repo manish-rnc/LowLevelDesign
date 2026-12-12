@@ -7,6 +7,7 @@
 6) Problems (solving method, case studies) 
 
 -----------------------------------------------------------------------------------------------------------
+Few notable resources : 
 
 https://www.geeksforgeeks.org/modern-c-design-patterns-tutorial/
 
