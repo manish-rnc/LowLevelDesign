@@ -1,4 +1,4 @@
-12 - 15 
+First learn Interview approach and coding structure also 
 -------------------
 
 1. Parking Lot System ( Management Systems )
