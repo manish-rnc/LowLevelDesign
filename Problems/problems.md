@@ -1,6 +1,3 @@
-First learn Interview approach, method for any LLD problem and coding structure also 
--------------------
-
 1. Tic-Tac-Toe   ( Basic OOP modelling, game loop )
 2. Parking Lot   ( Management Systems, Strategy, Factory, Singleton )
 3. Vending Machine / ATM Machine   ( State, ATM adds Chain of Responsibility )
