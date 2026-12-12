@@ -9,13 +9,9 @@
 -----------------------------------------------------------------------------------------------------------
 Few notable resources : 
 
-https://www.geeksforgeeks.org/modern-c-design-patterns-tutorial/
-
 https://refactoring.guru/design-patterns
 
-https://github.com/topics/low-level-design, https://github.com/ashishps1/awesome-low-level-design 
-
-https://algomaster.io/learn/lld/what-is-lld
+https://algomaster.io/learn/lld/what-is-lld, https://github.com/ashishps1/awesome-low-level-design 
 
 https://workat.tech/machine-coding 
 
